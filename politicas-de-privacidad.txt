@@ -1,0 +1,34 @@
+POLÍTICA DE PRIVACIDAD - YOUTUBE VIDEO DOWNLOADER
+Última actualización: 6 de diciembre de 2026
+Desarrollador: Mariano Damian
+
+1. Introducción
+La presente Política de Privacidad describe cómo la extensión de Google Chrome "YouTube Video Downloader" maneja la información de los usuarios. La privacidad del usuario es prioritaria y la extensión ha sido diseñada para funcionar íntegramente de manera local en su navegador.
+
+2. Datos que recopilamos
+"YouTube Video Downloader" NO recopila, almacena, vende, comparte ni transmite ningún tipo de dato personal o información identificable del usuario. En particular, la extensión NO recopila:
+- Información de identidad personal (nombre, correo electrónico, dirección IP, etc.).
+- Historial de navegación o actividad web.
+- Credenciales de inicio de sesión, cookies o tokens de sesión.
+- Datos financieros o de pago.
+- Métricas de uso, analíticas o telemetría.
+
+3. Funcionamiento y procesamiento local
+Todas las funciones de la extensión (detección del reproductor de video HTML5 en YouTube, lectura del título para nombrar el archivo, grabación mediante MediaRecorder y descarga del archivo MP4/WebM) se ejecutan exclusivamente de forma local dentro del navegador del usuario. Ningún fragmento de audio, video o metadato es enviado a servidores propios ni de terceros.
+
+4. Uso de permisos
+La extensión solicita únicamente los permisos mínimos indispensables para su funcionamiento:
+- activeTab: Se utiliza exclusivamente cuando el usuario abre el popup de la extensión para verificar que la pestaña activa pertenece a https://www.youtube.com/ y comunicarse con el reproductor activo en esa pestaña.
+- Acceso a https://www.youtube.com/* (script de contenido): Se utiliza únicamente para localizar el video o Short activo, obtener su título para el nombre del archivo y realizar la captura local cuando el usuario pulsa "Grabar", "Grabar todo" o "Detener y guardar".
+
+5. Almacenamiento local y cookies
+La extensión no utiliza cookies propias ni almacena datos persistentes del usuario mediante chrome.storage o bases de datos locales.
+
+6. Enlaces a sitios de terceros
+El menú emergente (popup) de la extensión incluye un botón voluntario de donación ("❤️ Donar ❤️") que redirige a la plataforma externa Mercado Pago (https://link.mercadopago.com.ar/marianodamian) únicamente si el usuario hace clic en él. La extensión no procesa pagos ni accede a la información ingresada en dicho sitio; cualquier interacción dentro de Mercado Pago se rige por las políticas de privacidad de esa plataforma.
+
+7. Cambios en esta Política de Privacidad
+Cualquier actualización de esta Política de Privacidad se reflejará en este documento con la fecha de última actualización correspondiente.
+
+8. Contacto
+Para consultas relacionadas con esta extensión o su Política de Privacidad, puede contactar al desarrollador: Mariano Damian (a través de la sección de soporte de la ficha en Chrome Web Store).
